@@ -8,12 +8,13 @@
 
 ---
 About Me:
-- 3rd year studying Data Science and Math at Northeastern University
-- Incoming at Amazon & DraftKings
-- Current Data Researcher at NEU
+- 4th year studying Data Science at Northeastern University
+- Incoming SDE at Amazon
+- Current SWE Intern at DraftKings
 - Current SWE Intern at ProcureMate
+- Current Data Researcher at NEU
 - Prev Software Co-op at J&J 
-- Bhangra Dancer at Boston University
+- Bhangra Dancer
 - Favorite Teams Emoji: <img src="https://em-content.zobj.net/source/microsoft-teams/337/slightly-smiling-face_1f642.png" width="15">
 - Interests Include: Tech with Impact, Sleeping, Astronomy, Any Show/Movie/Game, Eating, and More...
 
